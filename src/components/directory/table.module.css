@@ -40,7 +40,7 @@
 }
 
 .table th:nth-child(2) {
-  width: 7.9%;
+  width: 110px;
 }
 
 .table th:nth-child(3) {
@@ -136,6 +136,10 @@
   font-weight: 600;
 }
 
+.status > :is(i, svg) {
+  flex: none;
+}
+
 .status i {
   width: 12px;
   height: 12px;
@@ -189,10 +193,6 @@
 
   .table th:first-child {
     width: 32%;
-  }
-
-  .table th:nth-child(2) {
-    width: 12%;
   }
 
   .table th:nth-child(3) {
